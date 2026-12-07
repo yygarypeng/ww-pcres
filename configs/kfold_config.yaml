@@ -1,7 +1,4 @@
-# Tuned k-fold config: trial 5 of the constrained_v2 sweep (sweep/outputs_v2).
-# Fold-1 confirmation score 0.0444 vs 0.1431 untuned, feasible on every seed.
-# "untuned:" marks values that differ from untuned_kfold_config.yaml.
-# The sweep scored 60-epoch checkpoints; re-check the bias after full training.
+# Sweep-tuned k-fold config (constrained_v2 trial 5); "untuned:" marks changed values.
 parameters:
   seed: 2330
   folds: 8
@@ -57,5 +54,5 @@ mmd:
     - 1.2
     - 2.4
 paths:
-  saved_path: /root/work/ww-pcres/fold_meta_ggF_tuned_v2
+  saved_path: /root/work/ww-pcres/fold_meta_ggF_tuned_260925
   data_path: /root/data/danning_h5/ypeng/mc20_qe_v61_recotruth_ggF_merged.h5
